@@ -13,8 +13,8 @@ class InputData(BaseModel):
 
 
 @app.post("/sq_sum")
-def read_root(input_data: InputData) -> dict:
+def sq_sum(input_data: InputData) -> dict:
     """Simple app route to greet"""
     x_val = input_data.x
     y_val = input_data.y
-    return {"mod": (x_val**2 + y_val**2)}
+    return {"mod": round((x_val**2 + y_val**2), 6)}
